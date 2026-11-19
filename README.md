@@ -1,4 +1,4 @@
-# TP2 — Grafos (Algoritmos e Classificação de Dados — UNIPAMPA Bagé)
+# TP2 - Algoritmos e Classificação de Dados
 
 Implementação em Java das representações de grafo (modelo UML da disciplina) e dos algoritmos
 estudados em aula, com menu de demonstração, testes automáticos e o experimento LA × MA para
