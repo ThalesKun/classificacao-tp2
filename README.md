@@ -16,7 +16,7 @@ Requisitos: **Java 11+** (testado no 21). Para a análise: **Python 3** com `pan
 ./executar.sh executar BF dados/sample500-249500.gr MA      # algoritmo + arquivo + representação
 ./executar.sh executar FF dados/sample100-1980.gr LA 1 100  # origem 1, destino 100
 ./executar.sh experimento --execucoes 10 --aquecimento 3 --saida resultados
-python analise/analisar_resultados.py resultados             # boxplots + testes de hipótese
+python3 analise/analisar_resultados.py resultados            # boxplots + testes de hipótese
 ```
 
 Sem os scripts: `javac -encoding UTF-8 -d out $(find src -name "*.java")` e `java -cp out app.Main`.
@@ -107,7 +107,7 @@ Saídas em `resultados/`: `tempos.csv` (uma linha por execução), `memoria.csv`
 `ambiente.txt` (Java, SO, CPUs e parâmetros, para a seção de metodologia).
 
 `analise/analisar_resultados.py resultados` gera em `resultados/analise/`:
-- `boxplot_bellman_ford` e `boxplot_dijkstra` (.png e .pdf): tempos por |V| e densidade, LA × MA;
+- `boxplot_bellman_ford` e `boxplot_dijkstra` (.png): tempos por |V| e densidade, LA × MA;
 - `boxplot_hipotese_*`: grupos Ɛ-LA, Ɛ-MA, Ɗ-LA, Ɗ-MA;
 - `memoria`: memória da estrutura em LA × MA;
 - `tabela_resumo.tex`: tabela pronta para o LaTeX/Overleaf; `resumo.csv`;

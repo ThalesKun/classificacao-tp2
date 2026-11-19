@@ -3,14 +3,14 @@
 Análise dos resultados do experimento do TP2 (Grafos - ACD - UNIPAMPA).
 
 Lê <pasta>/tempos.csv (gerado por `java -cp out app.Main experimento`) e produz em <pasta>/analise/:
-  - boxplot_<algoritmo>.png/.pdf        : tempos por |V| e densidade, LA x MA (boxplots pedidos no enunciado)
-  - boxplot_hipotese_<algoritmo>.png/.pdf: grupos Ɛ-LA, Ɛ-MA, Ɗ-LA, Ɗ-MA (fatores A e B) por |V|
-  - memoria.png/.pdf                    : memória ocupada pelo grafo em LA e MA
+  - boxplot_<algoritmo>.png             : tempos por |V| e densidade, LA x MA (boxplots pedidos no enunciado)
+  - boxplot_hipotese_<algoritmo>.png    : grupos Ɛ-LA, Ɛ-MA, Ɗ-LA, Ɗ-MA (fatores A e B) por |V|
+  - memoria.png                         : memória ocupada pelo grafo em LA e MA
   - resumo.csv e tabela_resumo.tex      : média, desvio, mediana, mín, máx por configuração (tabela pronta p/ LaTeX)
   - testes_hipotese.txt / .csv          : testes do Fator A (LA x MA) e do Fator B (Ɛ x Ɗ) + ANOVA de 2 fatores
 
 Uso:
-  python analise/analisar_resultados.py [pasta_resultados] [--esparso 0.2 0.4] [--denso 0.8 1.0] [--alfa 0.05]
+  python3 analise/analisar_resultados.py [pasta_resultados] [--esparso 0.2 0.4] [--denso 0.8 1.0] [--alfa 0.05]
 
 Dependências: pandas, matplotlib, scipy  (pip install pandas matplotlib scipy)
 """
@@ -66,7 +66,6 @@ def legenda(fig, reps):
 
 def salvar(fig, base):
     fig.savefig(base + ".png", dpi=200, bbox_inches="tight")
-    fig.savefig(base + ".pdf", bbox_inches="tight")
     plt.close(fig)
 
 
