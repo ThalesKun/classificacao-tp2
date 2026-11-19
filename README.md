@@ -68,7 +68,7 @@ dados/            os 15 arquivos .gr do GTgraph-random
 Todos os algoritmos recebem `IGraph`, então rodam nas duas representações. Os comentários no código
 numeram as linhas conforme os pseudocódigos dos slides.
 
-## Decisões de implementação (vale citar no artigo)
+## Decisões de implementação
 
 1. **Arestas paralelas nos `.gr`.** O GTgraph-random sorteia arestas com reposição, então os arquivos
    repetem pares (u, v): o `sample500-249500.gr` tem 91.700 repetições. Como a matriz só guarda uma
