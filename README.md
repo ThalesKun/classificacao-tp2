@@ -15,7 +15,7 @@ Requisitos: **Java 11+** (testado no 21). Para a análise: **Python 3** com `pan
 ./executar.sh exemplos             # roda os 9 algoritmos nos grafos dos slides
 ./executar.sh executar BF dados/sample500-249500.gr MA      # algoritmo + arquivo + representação
 ./executar.sh executar FF dados/sample100-1980.gr LA 1 100  # origem 1, destino 100
-./executar.sh experimento --execucoes 10 --aquecimento 3 --saida resultados
+./executar.sh experimento --execucoes 30 --aquecimento 3 --saida resultados
 python3 analise/analisar_resultados.py resultados            # boxplots + testes de hipótese
 ```
 
@@ -101,7 +101,7 @@ uma), confere que BF e Dijkstra produzem as mesmas distâncias em LA e MA, faz u
 JIT (~3 s) + `--aquecimento` rodadas descartadas por arquivo e depois `--execucoes` rodadas medidas
 (≥ 10). Em cada rodada as 4 combinações algoritmo × representação rodam em ordem aleatória (semente
 fixa `--semente`). Tempo medido com `System.nanoTime()`, só do algoritmo (sem leitura do arquivo).
-Leva cerca de 2 minutos com 10 execuções. Feche outros programas durante a coleta.
+Leva cerca de 3 minutos com 30 execuções. Feche outros programas durante a coleta.
 
 Saídas em `resultados/`: `tempos.csv` (uma linha por execução), `memoria.csv`, `grafos.csv` e
 `ambiente.txt` (Java, SO, CPUs e parâmetros, para a seção de metodologia).
